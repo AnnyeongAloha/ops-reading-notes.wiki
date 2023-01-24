@@ -1,5 +1,7 @@
 # [BIOS and CMOS](https://www.learncomputerscienceonline.com/bios/)
 
+When building your very first computer, it can be a very overwhelming process, espeically if you are brand new to it. One of the most important steps after putting together the hardware of your system is to get the system to actually POST. This would ensure that your system is fully operational. 
+
 ## What is the BIOS?
 BIOS stands for Basic Input Output System. It is the system utility that loads the operation system when the computer is turned on.
 
