@@ -24,5 +24,6 @@ Starting with a tilde means you're starting from "my home directory."
 
 ## Explain what Linux is, using anything except English.
 ![Alt text](https://images7.memedroid.com/images/UPLOADED190/55b94239eeefc.jpeg)
-Linux is the kernel that has lead to the evolution of technology. Windows and MacOS are both made from a linux kernel. 
-I find the meme funny because inside of Windows is a linux kernal, but it also shows the growth that kernel has grown into, if that makes sense xD 
+
+
+Linuxは、テクノロジーの進化をもたらしたカーネルです。WindowsとMacOSはどちらもLinuxカーネルから作られています。 Windowsの内部はLinuxカーネルであるため、ミームは面白いと思いますが、カーネルが成長した成長も示しています。
