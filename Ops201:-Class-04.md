@@ -1,11 +1,33 @@
-Assignment Instructions
-Read for understanding the assigned resources for this class and watch any assigned videos.
-Skim and bookmark the additional resources provided.
-Add a new page to your reading notes.
-Add a link to this new page under the Table of Contents for this course.
-Complete the reading assignment in your new page by adding notes as follows:
-Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
-Answer each and every question or prompt presented in the assignment above.
-If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
-Make a section in your notes titled ## Things I want to know more about, and anytime a question arises in your mind, or something catches your curiosity, note it under this heading.
-If you utilize any content directly from the reading sources, be sure to identify what you are quoting, and cite the source.
+# Troubleshooting
+
+Whenever we run into any technical problems, we go through different methods and theories of what could possibly be causing the problem. This action what I would define troubleshooting to be. 
+
+From basic computer troubleshooting to troubleshooting an actual human being is almost similar in some aspects. 
+Wherever anything is broken, it can be fixed or solved. 
+
+![Alt text](file:///c%3A/Users/justi/OneDrive/Desktop/Troubleshoot%20.png)
+
+I. Identifying the Problem
+- Gatheing information: Get as much information from your #1 Source, the User. 
+- Duplicate the issue if possible 
+
+II. Establish a Thoery 
+- start with obvious 
+- consider EVERYTHING
+- make a list of possible causes: 
+    #### - start w/ easier theories and least difficult to test. 
+III. Test Theory
+- Confirm Theory: Determine next steps to resolve problem. 
+- Build a Plan: Correct issue w/ min. impact. 
+- Identify potential effects  : ALWAYS HAVE A BACK UP PLAN. 
+VI. Implement Solution 
+    - Fix issue. Escalate when necessary- having to pass the problem on to an expert. 
+V. Verify Full System Functionality 
+- Implement Preventative measures
+VI. DOCUMENT FINDINGS! 
+    - Document everything
+    - Keep everything organized 
+    - Create accessbile directories for these notes. 
+    - Grab screenshots of pertinent steps. 
+
+# Things I Want to Know more About
