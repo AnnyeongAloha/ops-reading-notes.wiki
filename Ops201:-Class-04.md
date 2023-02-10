@@ -5,7 +5,8 @@ Whenever we run into any technical problems, we go through different methods and
 From basic computer troubleshooting to troubleshooting an actual human being is almost similar in some aspects. 
 Wherever anything is broken, it can be fixed or solved. 
 
-![Alt text](file:///c%3A/Users/justi/OneDrive/Desktop/Troubleshoot%20.png)
+![Troubleshooting-process](https://user-images.githubusercontent.com/116544291/218017744-c7a0cc32-8b21-46fb-98ac-fc9283365c43.png)
+
 
 I. Identifying the Problem
 - Gatheing information: Get as much information from your #1 Source, the User. 
