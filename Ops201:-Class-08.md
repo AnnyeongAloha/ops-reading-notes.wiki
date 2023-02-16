@@ -22,6 +22,7 @@ Registry----> Memory stored in file- non-volatile memory
 
 ![image_720](https://user-images.githubusercontent.com/116544291/219248307-a1f0d80a-9ee5-407c-a47f-eda27b7b0a6f.png)
 ![image_720](https://user-images.githubusercontent.com/116544291/219248321-141b15cd-2c45-485b-bfff-8b454562a5d6.png)
+![image](https://user-images.githubusercontent.com/116544291/219248438-eafceded-d0fa-4798-a3a4-30e33e592871.png)
 
 
 ## Why You Might Want to Edit the Registry... 
