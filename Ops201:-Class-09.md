@@ -15,7 +15,7 @@ Add a link to this new page under the Table of Contents for this course.
 Complete the reading assignment in your new page by adding notes as follows:
 Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
 
-
+SOPs are important. They provide structure for a company or for a business to perform certain tasks.( i.e- hiring process, exiting process, conflict resolution, etc.) Ethan discussed about deviating from SOPs. It is possible, but when we deviate from SOPs we start to run into system problems. And that's when you have to do root problem analysis and see where in the system did it start getting all messed up. 
 
 Answer each and every question or prompt presented in the assignment above.
 
