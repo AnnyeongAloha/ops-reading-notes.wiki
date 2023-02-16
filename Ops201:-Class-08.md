@@ -20,9 +20,9 @@ On Windows 10 and Windows 7, the system-wide registry settings are stored in fil
 Registry----> Memory stored in file- non-volatile memory
 
 
-![Alt text](https://files.slack.com/files-pri/T039KG69K-F04PNH9MBRU/image.png)
+![image_720](https://user-images.githubusercontent.com/116544291/219248307-a1f0d80a-9ee5-407c-a47f-eda27b7b0a6f.png)
+![image_720](https://user-images.githubusercontent.com/116544291/219248321-141b15cd-2c45-485b-bfff-8b454562a5d6.png)
 
-![Alt text](https://files.slack.com/files-pri/T039KG69K-F04Q7Q89CM7/image.png)
 
 ## Why You Might Want to Edit the Registry... 
 
