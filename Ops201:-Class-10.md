@@ -17,3 +17,19 @@ Native tape support
 File level recovery from backup
 Whole VM recovery from backup
 VM file recovery from backup (VMX, VHD, VMDK, etc.)
+
+
+# VeeamZIP: Creates an ad-hoc backup of a running VM, gives benefits; 
+
+#### Able to copy a backup to another host without having to power off original VM. 
+
+## Powerful and Flexible Restores:
+Supports number of recovery scnenarios; including an entire VM, guest OS files, and individual application items. 
+
+## Quick Migration:
+Migrates a live VM between hosts or datastores with minimal downtime and without requiring clusters, shared storage, or even "VMware vMotion" or "Storage vMotion". 
+
+
+### VeeamZIP specifies two things: What VM you want/need to backup and where the resulting backup file will go to. 
+
+The backup is then deduplicated (within the single VM being backed up) and compressed; significantly lowers backup storage requirements. 
