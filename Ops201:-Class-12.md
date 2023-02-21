@@ -24,7 +24,7 @@ Make a section in your notes titled
 
 If you utilize any content directly from the reading sources, be sure to identify what you are quoting, and cite the source.
 
-# Introduction to pfSense: [An Open-Source Firewall and Router Platform](https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
+# [Introduction to pfSense: An Open-Source Firewall and Router Platform](https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
 
 ### What is pfSense? 
 
