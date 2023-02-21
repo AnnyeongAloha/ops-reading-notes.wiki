@@ -1,0 +1,6 @@
+SSD protection best practices 
+Ultimately, data recovery is a complicated process that can cost MSPs time and money that could be better spent elsewhere. Rather than scrambling to retrieve data or panicking when files cannot be restored at all, MSPs should take precautions to catch and address SSD problems before they become full-blown failures. Consider implementing the following best practices to protect your SSD’s performance and data retention.
+
+Download a program from a selection of existing free software options designed to monitor SSD health by tracking operating temperature and performance metrics.
+When investing in a new SSD, buy strategically. Many SSDs come equipped with S.M.A.R.T. (Self-Monitoring, Analysis, and Reporting Technology) that warns users of potential failure and prompts them to take preventative measures.
+Have a [backup strategy](https://www.n-able.com/blog/step-step-guide-backup-strategy-small-business). Backup data regularly and routinely, even if your SSD was purchased recently and appears to be in good health. Unexpected corruption, power surges, viruses, or physical harm could befall your drive and cause permanent data loss. You truly never know what could happen—which is why valuable data should always be duplicated somewhere secure.
