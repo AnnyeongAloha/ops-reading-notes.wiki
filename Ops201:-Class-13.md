@@ -1,4 +1,4 @@
-Assignment Instructions
+## Assignment Instructions
 Read for understanding the assigned resources for this class and watch any assigned videos.
 
 Skim and bookmark the additional resources provided.
@@ -16,11 +16,9 @@ Answer each and every question or prompt presented in the assignment above.
 If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
 
 
-Make a section in your notes titled ## Things I want to know more about, and anytime a question arises in your mind, or something catches your curiosity, note it under this heading.
+## Things I want to know more about, and anytime a question arises in your mind, or something catches your curiosity, note it under this heading.
 
 
 If you utilize any content directly from the reading sources, be sure to identify what you are quoting, and cite the source.
 
-https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
 
-https://www.dummies.com/wp-content/uploads/Privileged-Access-Cloud-Security-For-Dummies-Thycotic-Special-Edition.pdf
