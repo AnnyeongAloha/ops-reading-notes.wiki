@@ -22,7 +22,8 @@ If there are no questions provided, summarize and explain this topic via an anal
 If you utilize any content directly from the reading sources, be sure to identify what you are quoting, and cite the source.
 
 
-# Importance of Virtualization in the Amazon EC2 Cloud
+# [Importance of Virtualization in the Amazon EC2 Cloud](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
+
 
 Importance of Cloud Virtualization in IaaS cloud service model. 
 
